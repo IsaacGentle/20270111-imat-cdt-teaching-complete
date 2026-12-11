@@ -10,6 +10,10 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IsaacGentle/20270111-imat-cdt-teaching-complete/blob/main/Workshop_0/Workshop_0.ipynb)
 
+<a href="https://colab.research.google.com/github/IsaacGentle/20270111-imat-cdt-teaching-complete/blob/main/Workshop_0/Workshop_0.ipynb" target="_blank">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
 ### Workshop 1a (Properties of light)
 
 - Explore the properties of light and the solar spectrum.

@@ -1,0 +1,22 @@
+name: course-env
+channels:
+  - conda-forge
+channel_priority: strict
+dependencies:
+  # Core Python
+  - python=3.12
+
+  # Scientific stack
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+
+  # Colour science
+  - colour-science
+
+  # Jupyter + widgets
+  - jupyterlab
+  - notebook
+  - ipywidgets
+  - ipykernel

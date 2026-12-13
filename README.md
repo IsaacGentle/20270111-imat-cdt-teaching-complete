@@ -1,6 +1,7 @@
 # Teaching materials for IMAT CDT workshop
-### Authors: Dr. Isaac Holmes-Gentle
 ### Date: 2027-01-11
+#### Authors: Dr. Isaac Holmes-Gentle, ...
+#### With contributions from Dr. Ibbi Martys Ahmet
 
 ##  Workshop overview
 
@@ -18,6 +19,8 @@
 
 
 ### Workshop 2a (Quantum metrics)
+
+- Explore the quantum metrics in photovoltaics, photoelectrochemistry and photocatalysis.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IsaacGentle/20270111-imat-cdt-teaching-complete/blob/main/Workshop_2a/Workshop_2a.ipynb)
 
